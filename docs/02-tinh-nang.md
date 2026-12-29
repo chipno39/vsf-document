@@ -21,10 +21,10 @@ Tính năng nhóm tự nghĩ thêm chưa có ở đây, xem [tính năng mới](
 Dùng cho cả sản phẩm lẫn từng linh kiện. Cách bán: [mô hình bán hàng](05-mo-hinh-ban-hang.md).
 
 - **Mua món vừa tìm bằng ảnh:** xác nhận đúng model rồi đặt mua ngay. Với linh kiện thì kiểm tra có lắp vừa máy không.
-- **Xem nơi bán:** AnyLens, đối tác, sàn và cửa hàng gần đây. Ghi rõ ai là người bán.
+- **Xem nơi bán:** DeepSnap, đối tác, sàn và cửa hàng gần đây. Ghi rõ ai là người bán.
 - **So sánh giá:** xếp từ rẻ đến đắt, kèm phí giao và tình trạng còn hàng.
 - **Lọc loại hàng:** chính hãng, hàng tương thích, hàng đã qua sử dụng.
-- **Giỏ hàng, thanh toán:** khi mua hàng do AnyLens bán.
+- **Giỏ hàng, thanh toán:** khi mua hàng do DeepSnap bán.
 - **Mua qua đối tác:** mở trang đối tác hoặc chuyển đơn cho họ.
 - **Theo dõi đơn hàng:** xem trạng thái, gửi yêu cầu đổi trả.
 - **Theo dõi giá (*):** lưu món, được báo khi giảm giá.
@@ -68,7 +68,7 @@ Dùng cho thiết bị và xe cộ.
 
 ## 7. Cổng đối tác
 
-Dành cho cửa hàng và tiệm sửa. AnyLens nhận % hoa hồng.
+Dành cho cửa hàng và tiệm sửa. DeepSnap nhận % hoa hồng.
 
 - **Đăng ký và xác thực:** kiểm tra danh tính trước khi cho bán.
 - **Đăng hàng, giá, tồn kho:** đối tác tự cập nhật, nên không cần bot lấy giá.
@@ -78,13 +78,13 @@ Dành cho cửa hàng và tiệm sửa. AnyLens nhận % hoa hồng.
 
 ## 8. Nhập hàng và bán lại
 
-Dành cho hàng do AnyLens tự bán.
+Dành cho hàng do DeepSnap tự bán.
 
 - **Nguồn hàng:** danh sách nhà cung cấp, giá nhập, độ tin cậy.
 - **Cách nhập hàng:** có đơn mới nhập, hoặc nhập sẵn món bán chạy.
 - **Tính giá bán:** giá nhập + chi phí + lãi.
 - **Xử lý đơn, giao hàng:** nhập hàng, kiểm đúng mã, giao cho khách.
-- **Đổi trả, bảo hành:** AnyLens chịu trách nhiệm với khách.
+- **Đổi trả, bảo hành:** DeepSnap chịu trách nhiệm với khách.
 
 ## 9. AI
 

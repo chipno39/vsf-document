@@ -7,7 +7,7 @@ Bản nháp ngày 29/12/2026. Mentor yêu cầu làm thêm "hướng dẫn ngư�
 | 1. Hướng dẫn người lần đầu vào hệ thống | Chưa, thêm ở nhánh 11 |
 | 2. Hướng dẫn tự sửa, tự thay linh kiện | Mới có link ở nhánh 4, thêm bản từng bước ở nhánh 11 |
 | 3. Sách hướng dẫn sử dụng của chính món đồ | Có, "Tài liệu của hãng" ở nhánh 1 |
-| 4. Tài liệu hướng dẫn sử dụng AnyLens, nộp kèm dự án | Chưa, viết khi đã có giao diện |
+| 4. Tài liệu hướng dẫn sử dụng DeepSnap, nộp kèm dự án | Chưa, viết khi đã có giao diện |
 
 Trong lúc chờ, nhóm làm cả cách 1 và cách 2.
 
