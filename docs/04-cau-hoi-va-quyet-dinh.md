@@ -4,7 +4,7 @@
 
 | # | Câu hỏi | Vì sao cần biết |
 |---|---|---|
-| 1 | Tên AnyLens đã được chưa? | Tên trước mentor chưa ưng |
+| 1 | Tên DeepSnap đã được chưa? | Tên trước mentor chưa ưng |
 | 2 | Nhận diện mọi thứ, còn BOM, giá, sửa chữa làm kỹ cho laptop/PC và điện thoại trước được không? | Quyết định lượng dữ liệu phải chuẩn bị |
 | 3 | BOM là mọi bộ phận trong máy, hay chỉ món cần mua để sửa kèm tiền công? | Hai cách cần dữ liệu khác nhau |
 | 4 | Bán hàng là làm thật hay demo với dữ liệu giả lập? | Ảnh hưởng thanh toán, pháp lý và nguồn dữ liệu |
@@ -15,8 +15,8 @@
 
 | # | Việc | Đề xuất |
 |---|---|---|
-| 1 | Tên hệ thống | AnyLens. Tìm nhanh chưa thấy trùng đúng tên, chưa tra nhãn hiệu. Nhiều app cùng loại có tên gần giống |
-| 2 | Tính năng mới | So máy trước và sau khi sửa, kèm soi báo giá. Xem [tính năng mới](03-tinh-nang-moi.md) |
+| 1 | Tên hệ thống | DeepSnap. Chưa thấy app nhận diện đồ vật nào trùng tên. Đã có [thư viện DeepSNAP của Stanford](https://github.com/snap-stanford/deepsnap) và công ty phần mềm [Deepsnap Softech](https://softwarefinder.com/software-development/deepsnap-softech), tên miền deepsnap.com đã có người đăng ký. Chưa tra nhãn hiệu |
+| 2 | Tính năng mới | So máy trước và sau khi sửa, rã máy tính giá, kèm soi báo giá. Xem [tính năng mới](03-tinh-nang-moi.md) |
 | 3 | Thứ tự làm hai cách bán | Dẫn link đối tác trước, rồi có đơn mới nhập. Xem [mô hình bán hàng](05-mo-hinh-ban-hang.md) |
 | 4 | Ý nghĩa dấu (*) | Có phải là "làm sau" không? |
 | 5 | Lịch sử có giữ ảnh không | Quy tắc cũ cấm lưu ảnh khách. Có thể chỉ lưu kết quả, hoặc giữ ảnh trên máy người dùng |

@@ -1,6 +1,6 @@
-# AnyLens (tên nháp)
+# DeepSnap (tên nháp)
 
-Chụp một món đồ để biết đó là gì, bên trong có những linh kiện nào, giá bao nhiêu, sửa thế nào, rồi mua luôn từ AnyLens hoặc đối tác.
+Chụp một món đồ để biết đó là gì, bên trong có những linh kiện nào, giá bao nhiêu, sửa thế nào, rồi mua luôn từ DeepSnap hoặc đối tác.
 
 Repo này **chỉ chứa tài liệu**. Tài liệu được duyệt xong mới viết code, ở một repo khác.
 
@@ -15,6 +15,7 @@ Repo này **chỉ chứa tài liệu**. Tài liệu được duyệt xong mới 
 | 5 | [Câu hỏi và quyết định](docs/04-cau-hoi-va-quyet-dinh.md) | Việc chưa chốt và việc đã chốt | Cập nhật liên tục |
 | 6 | [Mô hình bán hàng](docs/05-mo-hinh-ban-hang.md) | Tự bán, đối tác bán lấy hoa hồng, quy định | Nháp |
 | 7 | [Hướng dẫn người dùng](docs/06-huong-dan-nguoi-dung.md) | Lần đầu vào, cách chụp, tự thay linh kiện | Nháp, chờ hỏi mentor |
+| 8 | [Giao diện](docs/07-giao-dien.md) | Chia 30 màn hình cho hai người, quy ước chung cho điện thoại và máy tính | Đề xuất, chờ hai người thống nhất |
 
 Cách làm việc chung: [AGENTS.md](AGENTS.md). Góp ý: [docs/gop-y](docs/gop-y/README.md).
 

@@ -30,7 +30,7 @@ Phần này là nhận định của nhóm, chưa khảo sát người dùng.
 - Có BOM (Bill of Materials, bảng kê linh kiện) và chi phí gồm cả tiền công.
 - Có hướng dẫn người dùng.
 - Có ứng dụng AI.
-- Có bán hàng: AnyLens mua hàng từ nguồn khác rồi bán lại, hoặc đối tác bán và AnyLens lấy % hoa hồng.
+- Có bán hàng: DeepSnap mua hàng từ nguồn khác rồi bán lại, hoặc đối tác bán và DeepSnap lấy % hoa hồng.
 
 ## 4. Luồng chính
 
@@ -39,7 +39,7 @@ Phần này là nhận định của nhóm, chưa khảo sát người dùng.
 3. Người dùng chọn đúng món, sửa nếu nhận sai.
 4. Hệ thống hiện thông tin, cấu hình và BOM.
 5. Người dùng bấm vào một linh kiện để xem giá, cách sửa, nơi mua.
-6. Người dùng mua luôn, từ AnyLens hoặc từ đối tác. Chi tiết: [mô hình bán hàng](05-mo-hinh-ban-hang.md).
+6. Người dùng mua luôn, từ DeepSnap hoặc từ đối tác. Chi tiết: [mô hình bán hàng](05-mo-hinh-ban-hang.md).
 
 ## 5. Phạm vi đề xuất
 
